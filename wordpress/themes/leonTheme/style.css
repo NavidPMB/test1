@@ -1,0 +1,55 @@
+/*
+Theme Name: leonTheme
+Theme URI: http://localhost:8080
+Author: LeonLab
+Author URI: https://leonlab.example
+Description: Minimal local WordPress theme scaffold created for LeonLab ticket 16.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.5
+Requires PHP: 8.1
+Text Domain: leontheme
+*/
+
+:root {
+  --leon-bg: #f5f1ea;
+  --leon-text: #1f2933;
+  --leon-accent: #b45309;
+  --leon-surface: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--leon-bg);
+  color: var(--leon-text);
+}
+
+.site-header,
+.site-footer {
+  background: var(--leon-text);
+  color: #fff;
+  padding: 1.5rem;
+}
+
+.site-main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+}
+
+.hero {
+  background: var(--leon-surface);
+  border-left: 6px solid var(--leon-accent);
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.hero h1 {
+  margin-top: 0;
+}
+
+.hero a {
+  color: var(--leon-accent);
+}
